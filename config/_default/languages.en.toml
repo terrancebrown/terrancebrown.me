@@ -8,6 +8,7 @@ title = "Low Polygon"
 [params]
   description = "Meanderings on stationery, gaming, books, and the universe."
   dateFormat = "2 January 2006"
+  images = ["/images/og-default.jpg"]
 
 [params.author]
   name = "Terrance Brown"
